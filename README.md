@@ -1,3 +1,13 @@
+---
+title: ListingCraft
+emoji: 🛒
+colorFrom: blue
+colorTo: indigo
+sdk: docker
+app_port: 7860
+pinned: false
+---
+
 # ListingCraft
 
 面向海外 Amazon / Shopify / Etsy 卖家的 AI listing 改写工具（MVP）。
